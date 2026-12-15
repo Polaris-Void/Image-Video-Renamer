@@ -1,8 +1,8 @@
 @echo off
 setlocal enabledelayedexpansion
-title Image Batch Renamer -- JPG Renamer
+title Media Extension Standardizer -- Image to JPG
 :: ==============================================================
-::  IMAGE BATCH RENAMER
+::  IMAGE EXTENSION STANDARDIZER (IMAGE TO JPG)
 ::  Renames all recognized image file extensions to .jpg
 ::  Scope       : Script directory + ALL subdirectories (recursive)
 ::  Exclusion   : .jpg (already the target format)
@@ -19,7 +19,7 @@ set "count=0"
 set "duplicates=0"
 set "failed=0"
 echo.
-echo  [START]  Image Batch Renamer
+echo  [START]  Image Extension Standardizer
 echo  [DIR]    %~dp0  (including all subfolders)
 echo  ============================================================
 echo.
@@ -53,8 +53,8 @@ for /r "%~dp0" %%f in (
 *.iiq   *.cap   *.eip
 *.rwl   *.bay   *.erf
 *.mef   *.mos   *.x3f
-*.r3d   *.rwz   *.braw
-*.ari   *.gpr
+*.rwz
+*.gpr
 ) do (
 if /i not "%%~xf"==".jpg" (
 if exist "%%~dpnf.jpg" (

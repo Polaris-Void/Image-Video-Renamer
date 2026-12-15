@@ -1,8 +1,8 @@
 @echo off
 setlocal enabledelayedexpansion
-title Video Batch Renamer -- MP4 Renamer
+title Media Extension Standardizer -- Video to MP4
 :: ==============================================================
-::  VIDEO BATCH RENAMER
+::  VIDEO EXTENSION STANDARDIZER (VIDEO TO MP4)
 ::  Renames all recognized video file extensions to .mp4
 ::  Scope       : Script directory + ALL subdirectories (recursive)
 ::  Exclusion   : .mp4 (already the target format)
@@ -18,7 +18,7 @@ set "count=0"
 set "duplicates=0"
 set "failed=0"
 echo.
-echo  [START]  Video Batch Renamer
+echo  [START]  Video Extension Standardizer
 echo  [DIR]    %~dp0  (including all subfolders)
 echo  ============================================================
 echo.
